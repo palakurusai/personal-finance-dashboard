@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Savings Report</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>Savings Goal Tracker</h1>
+
+<h2>Current Savings:
+₹ {{ savings }}
+</h2>
+
+<h2>Goal:
+₹ {{ goal }}
+</h2>
+
+<progress
+value="{{ progress }}"
+max="100">
+</progress>
+
+<p>
+{{ progress|round(2) }}%
+Completed
+</p>
+
+<a href="/">
+Back
+</a>
+
+</body>
+</html>
